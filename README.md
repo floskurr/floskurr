@@ -1,21 +1,25 @@
-### hey, i'm flo.
+<img src="assets/hero.png" alt="hey, i'm flo. — I build things where code meets hardware, light and design." width="100%">
 
-Developer who likes building things that live somewhere between code, hardware and design.
+<br>
 
-**Right now**
+### selected work
 
-- Developing for kode.diy and building my own Flipper Zero modules
-- Designing custom hardware for my sim racing rig
-- Building AI agents and automations that take the boring parts off my plate
-- Designing interfaces and brand stuff in Figma
+<p>
+  <a href="https://github.com/floskurr/packet-storm-kode"><img src="assets/packet-storm.png" alt="Packet Storm — arcade game for the Kode Dot" width="49%"></a>
+  <a href="https://github.com/floskurr/MA3OSCConsole"><img src="assets/ma3-osc-console.png" alt="MA3 OSC Console — DIY grandMA3 controller" width="49%"></a>
+  <a href="https://github.com/floskurr/SimpleTimecodeSender"><img src="assets/timecode-sender.png" alt="Simple Timecode Sender" width="49%"></a>
+  <a href="https://github.com/floskurr/sma-sunnywebbox-mqtt"><img src="assets/sunny-webbox-mqtt.png" alt="Sunny WebBox to MQTT" width="49%"></a>
+</p>
 
-**Toolbox**
+### on the bench
 
-- Languages: TypeScript · Python · C++ · C# · Java · Shell
-- Web: React · Vite
-- AI: LLM APIs · agents · MCP
-- Cloud & data: AWS · Google Cloud · SQLite
-- Hardware: Arduino · Raspberry Pi · Flipper Zero
-- Design: Figma · Blender · Adobe CC
+- More games and tools for the **Kode Dot**
+- Custom **Flipper Zero** modules
+- Hardware for my **sim racing** rig
+- **AI agents** that take the boring parts off my plate
 
-**Elsewhere** — [Reddit](https://reddit.com/user/KakeCooker)
+<br>
+
+<img src="assets/toolbox.png" alt="Toolbox: TypeScript, Python, C/C++, C#, Java · ESP32, Raspberry Pi, Pico/Arduino, Flipper Zero · React, Vite, LLM APIs, Agents/MCP · Docker, MQTT, AWS, Google Cloud · Figma, Blender, Adobe CC, DaVinci Resolve" width="100%">
+
+<sub>find me on <a href="https://reddit.com/user/KakeCooker">reddit</a> · designed in figma</sub>
