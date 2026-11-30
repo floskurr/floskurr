@@ -1,6 +1,9 @@
-<img src="assets/hero.png" alt="hey, i'm flo. — I build things where code meets hardware, light and design." width="100%">
+<a href="https://floskurr.de"><img src="assets/hero.png" alt="hey, i'm flo. — I build things where code meets hardware, light and design." width="100%"></a>
 
-<br>
+<p>
+  <a href="https://floskurr.de"><b>floskurr.de ↗</b></a>
+  &nbsp;·&nbsp; IT, homelab & automation — projects, setup and more on my website
+</p>
 
 ### selected work
 
@@ -13,6 +16,7 @@
 
 ### on the bench
 
+- My **homelab**: Proxmox cluster, Docker, Zabbix monitoring, all documented in a self-hosted wiki
 - More games and tools for the **Kode Dot**
 - Custom **Flipper Zero** modules
 - Hardware for my **sim racing** rig
@@ -22,4 +26,4 @@
 
 <img src="assets/toolbox.png" alt="Toolbox: TypeScript, Python, C/C++, C#, Java · ESP32, Raspberry Pi, Pico/Arduino, Flipper Zero · React, Vite, LLM APIs, Agents/MCP · Docker, MQTT, AWS, Google Cloud · Figma, Blender, Adobe CC, DaVinci Resolve" width="100%">
 
-<sub>find me on <a href="https://reddit.com/user/KakeCooker">reddit</a> · designed in figma</sub>
+<sub><a href="https://floskurr.de">floskurr.de</a> · <a href="https://reddit.com/user/KakeCooker">reddit</a> · designed in figma</sub>
